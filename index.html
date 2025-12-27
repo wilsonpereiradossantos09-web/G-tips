@@ -3,10 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <title>G-Tips</title>
+    <style>
+        .botao-dica {
+            background-color: #e94560;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s; /* Deixa a mudança de cor suave */
+            margin-top: 20px;
+        }
+
+        .botao-dica:hover {
+            background-color: #0f3460; /* Cor que muda ao passar o mouse */
+            transform: scale(1.1);    /* O botão cresce um pouquinho */
+        }
+    </style>
 </head>
 <body style="background-color: #1a1a2e; color: #e94560; font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0;">
     <h1 style="font-size: 3rem; margin-bottom: 10px;">G-Tips</h1>
-    <p style="color: #0f3460; background: #e94560; padding: 10px 20px; border-radius: 5px; font-weight: bold;">DICAS DE OURO PARA CÓDIGO</p>
-    <footer style="margin-top: 20px; color: #4e4e6a;">Criado por Wilson dos Santos</footer>
+    <p style="color: white; opacity: 0.8;">DICAS DE OURO PARA CÓDIGO</p>
+    
+    <button class="botao-dica">VER NOVA DICA</button>
+
+    <footer style="margin-top: 40px; color: #4e4e6a;">Criado por Wilson dos Santos</footer>
 </body>
 </html>
